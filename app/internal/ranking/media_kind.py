@@ -157,7 +157,7 @@ def implausible_size(size_bytes: int, runtime_minutes: int | None) -> str | None
     title claims.
 
     Title filtering cannot separate an audiobook from a music album of the same
-    name - "Lady of the Lake" returns four albums and a single classical track,
+    name - one short title returns four albums and a single classical track,
     none of them the book. But a 12-hour audiobook cannot fit in 40 MB, and
     that is decidable before grabbing anything.
 
